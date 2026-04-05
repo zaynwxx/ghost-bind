@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghost Bind Oficial</title>
+
+<style>
+body{
+  font-family: Arial;
+  background:#020617;
+  color:#fff;
+  margin:0;
+}
+
+header{
+  background:#0f172a;
+  padding:20px;
+  text-align:center;
+  font-size:22px;
+}
+
+.container{
+  display:flex;
+  justify-content:center;
+  padding:40px;
+}
+
+.card{
+  background:#1e293b;
+  padding:25px;
+  border-radius:15px;
+  width:320px;
+  text-align:center;
+}
+
+img{
+  width:100%;
+  border-radius:10px;
+}
+
+.price{
+  font-size:30px;
+  color:#22c55e;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  margin-top:10px;
+  cursor:pointer;
+}
+
+.buy{
+  background:#3b82f6;
+  color:#fff;
+}
+
+.fake{
+  font-size:12px;
+  color:#94a3b8;
+  margin-top:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>⚡ Ghost Bind Oficial</header>
+
+<div class="container">
+<div class="card">
+
+<img src="ghost.png">
+
+<h2>Ghost Bind</h2>
+
+<div class="price">R$ 30</div>
+
+<p>🔥 Melhore sua edição 100% sem dúvidas</p>
+
+<button class="buy" onclick="comprar()">Comprar Agora</button>
+
+<p class="fake">
+👁️ 23 pessoas vendo agora<br>
+⭐ 4.9/5 avaliações<br>
+🚀 Acesso imediato após pagamento
+</p>
+
+</div>
+</div>
+
+<script>
+function comprar(){
+  window.open("https://mpago.la/1XRMd9U", "_blank");
+}
+</script>
+
+</body>
+</html>
